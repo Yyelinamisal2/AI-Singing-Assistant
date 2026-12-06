@@ -1,0 +1,13 @@
+node_modules/
+dist/
+data/
+uploads/
+reports/
+*.db
+*.sqlite
+.env
+ai-singing-assistant-flask/venv/
+ai-singing-assistant-flask/__pycache__/
+ai-singing-assistant-flask/uploads/
+ai-singing-assistant-flask/reports/
+ai-singing-assistant-flask/*.db

@@ -1,0 +1,6 @@
+{
+  "name": "AI Singing Assistant",
+  "description": "Discover Your Voice. Improve Your Singing. Personal AI vocal coach with real-time recording, pitch detection, vocal range tracking, and guided exercises.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
