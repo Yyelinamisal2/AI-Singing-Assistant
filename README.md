@@ -158,3 +158,8 @@ python app.py
 - Real-time karaoke-style target pitch track overlay while singing.
 - Vocal separation (Demucs/Spleeter) to analyse singing over instrumental backing tracks.
 - Vibrato rate/extent characterization and breath-phrase timing detection.
+## Project Demonstration Video
+
+Watch the AI Singing Assistant project demonstration:
+
+[Click here to watch the video](https://drive.google.com/file/d/13_9jRVMkCdO7YOFvR-mP702vqjU2PWUE/view?usp=drive_link)
